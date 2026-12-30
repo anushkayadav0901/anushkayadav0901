@@ -7,7 +7,7 @@
     <td>
       <ul>
         <li>
-          <strong>Full Stack & AI Developer</strong> • <strong>7× Hackathon Winner</strong> • <strong>President @ GDG On Campus IGDTUW</strong>
+          <strong>Full Stack & AI Developer</strong> • <strong>8× Hackathon Winner</strong> • <strong>President @ GDG On Campus IGDTUW</strong>
         </li>
         <li>3rd year B.Tech CSE student at IGDTUW, Delhi.</li>
         <li>I like building at the intersection of <strong>AI/ML</strong>, <strong>Web & Mobile</strong>, <strong>AR/VR</strong>, and <strong>3D</strong>.</li>
